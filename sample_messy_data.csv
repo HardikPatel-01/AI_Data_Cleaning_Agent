@@ -1,0 +1,9 @@
+Customer_ID,Customer_Name,Age,City,Salary,Order_Date,Category
+C001, Rahul ,25,ahmedabad,30000,2026-01-05,Electronics
+C002,Priya,,SURAT,45000,05/02/2026,Fashion
+C003,Amit,28, Ahmedabad ,,2026/03/07,Electronics
+C003,Amit,28, Ahmedabad ,,2026/03/07,Electronics
+C004,Neha,200,mumbai,52000,2026-04-08,Fashion
+C005, Karan,31,Surat,,09-05-2026,Grocery
+C006,Meera,29,AHMEDABAD,39000,2026-06-10, grocery
+C007,Arjun,27, Vadodara,41000,2026-07-11,Electronics
